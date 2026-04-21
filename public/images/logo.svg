@@ -1,0 +1,23 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="32" cy="32" r="30" fill="#2563EB"/>
+  
+  <!-- Ticket shape -->
+  <rect x="16" y="20" width="32" height="24" rx="3" fill="white"/>
+  
+  <!-- Ticket perforation -->
+  <rect x="20" y="24" width="24" height="2" fill="#2563EB"/>
+  <rect x="20" y="28" width="24" height="2" fill="#2563EB"/>
+  <rect x="20" y="32" width="16" height="2" fill="#2563EB"/>
+  
+  <!-- Ticket stub -->
+  <rect x="44" y="24" width="4" height="16" fill="white"/>
+  
+  <!-- Headset icon overlay -->
+  <path d="M24 36C24 38.2091 25.7909 40 28 40H36C38.2091 40 40 38.2091 40 36" stroke="#2563EB" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="28" cy="40" r="2" fill="#2563EB"/>
+  <circle cx="36" cy="40" r="2" fill="#2563EB"/>
+  
+  <!-- Microphone -->
+  <rect x="30" y="34" width="4" height="6" fill="#2563EB" rx="1"/>
+</svg>
